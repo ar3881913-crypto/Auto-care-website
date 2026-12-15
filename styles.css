@@ -19,7 +19,7 @@
   --pill-bg: rgba(148, 163, 184, 0.12);
   --font-display: "Instrument Sans", "Inter", sans-serif;
   --font-body: "Instrument Sans", "Inter", sans-serif;
-  --ease-framer: cubic-bezier(0.44, 0, 0.56, 1);
+  --ease-smooth: cubic-bezier(0.44, 0, 0.56, 1);
   --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
   --color-primary-red: var(--red);
   --color-dark-bg: var(--dark);
@@ -86,7 +86,7 @@ textarea {
   font-family: inherit;
 }
 
-/* Typography Presets (exact Framer presets) */
+/* Typography Presets */
 .text-h1 {
   font-family: var(--font-display);
   font-size: 100px;
@@ -358,7 +358,7 @@ textarea {
   opacity: 1;
   transition:
     transform 0.5s var(--ease-spring),
-    opacity 0.25s var(--ease-framer) 0.05s;
+    opacity 0.25s var(--ease-smooth) 0.05s;
 }
 
 .site-header.menu-open .header-book-btn {
@@ -367,7 +367,7 @@ textarea {
   pointer-events: none;
   transition:
     transform 0.5s var(--ease-spring),
-    opacity 0.2s var(--ease-framer) 0.22s;
+    opacity 0.2s var(--ease-smooth) 0.22s;
 }
 
 .header-book-btn.is-bordered {
@@ -387,7 +387,7 @@ textarea {
   height: 30px;
   position: absolute;
   left: 0;
-  transition: transform 0.35s var(--ease-framer), top 0.35s var(--ease-framer), bottom 0.35s var(--ease-framer);
+  transition: transform 0.35s var(--ease-smooth), top 0.35s var(--ease-smooth), bottom 0.35s var(--ease-smooth);
 }
 
 .header-book-icon-wrap .icon-primary {
@@ -447,7 +447,7 @@ textarea {
   height: 2px;
   background-color: var(--dark);
   border-radius: 10px;
-  transition: all 0.35s var(--ease-framer);
+  transition: all 0.35s var(--ease-smooth);
 }
 
 .hamburger-icon .line-top {
@@ -580,7 +580,7 @@ textarea {
 .menu-nav-link h5 {
   color: var(--dark);
   user-select: none;
-  transition: color 0.3s var(--ease-framer);
+  transition: color 0.3s var(--ease-smooth);
 }
 
 .menu-nav-link:hover h5 {
@@ -608,7 +608,7 @@ textarea {
   transform: translateX(0);
 }
 
-/* ==================== PRIMARY PILL BUTTON (framer-UYDiI) ==================== */
+/* ==================== PRIMARY PILL BUTTON ==================== */
 .pill-btn {
   background-color: var(--red);
   border-radius: 100px;
@@ -630,7 +630,7 @@ textarea {
   white-space: pre;
   position: relative;
   z-index: 2;
-  transition: color 0.55s var(--ease-framer);
+  transition: color 0.55s var(--ease-smooth);
 }
 
 .pill-btn .pill-bg {
@@ -642,7 +642,7 @@ textarea {
   background-color: var(--white);
   border-radius: 100px;
   z-index: 1;
-  transition: width 0.65s var(--ease-framer), left 0.65s var(--ease-framer), right 0.65s var(--ease-framer);
+  transition: width 0.65s var(--ease-smooth), left 0.65s var(--ease-smooth), right 0.65s var(--ease-smooth);
 }
 
 .pill-btn .pill-icon-wrap {
@@ -661,7 +661,7 @@ textarea {
   width: 24px;
   height: 24px;
   color: var(--red);
-  transition: transform 0.55s var(--ease-framer);
+  transition: transform 0.55s var(--ease-smooth);
 }
 
 .pill-btn:hover .pill-bg {
@@ -703,7 +703,7 @@ textarea {
   transform: rotate(-45deg);
 }
 
-/* ==================== EYEBROW BADGE (framer-kwkeR) ==================== */
+/* ==================== EYEBROW BADGE ==================== */
 .eyebrow-badge {
   display: inline-flex;
   align-items: center;
@@ -720,7 +720,7 @@ textarea {
   flex-shrink: 0;
   opacity: 0;
   transform: translateX(var(--eyebrow-x, 0px)) scale(0.82);
-  transition: transform 0.75s var(--ease-spring) 0.05s, opacity 0.3s var(--ease-framer);
+  transition: transform 0.75s var(--ease-spring) 0.05s, opacity 0.3s var(--ease-smooth);
 }
 
 .eyebrow-badge .star-right {
@@ -733,7 +733,7 @@ textarea {
   clip-path: inset(0 50% 0 50%);
   transform: scale(0.92);
   transition:
-    opacity 0.55s var(--ease-framer) 0.14s,
+    opacity 0.55s var(--ease-smooth) 0.14s,
     clip-path 0.75s var(--ease-spring) 0.12s,
     transform 0.65s var(--ease-spring) 0.12s;
   white-space: pre;
@@ -763,8 +763,8 @@ textarea {
   display: none;
 }
 
-/* ==================== HERO SECTION (.framer-um07fi) ==================== */
-.framer-um07fi {
+/* ==================== HERO SECTION ==================== */
+.hero-section {
   position: relative;
   width: 100%;
   height: 100vh;
@@ -779,7 +779,7 @@ textarea {
 }
 
 /* 50% black overlay over hero background */
-.framer-um07fi::before {
+.hero-section::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -789,7 +789,7 @@ textarea {
 }
 
 /* Red Wipe Curtain Reveal on load */
-.framer-1bqw7fk {
+.hero-cover {
   position: absolute;
   top: 0;
   left: 0;
@@ -803,12 +803,12 @@ textarea {
   pointer-events: none;
 }
 
-.framer-1bqw7fk.revealed {
+.hero-cover.revealed {
   transform: scaleX(0);
 }
 
 /* Background Canvas Container */
-.framer-703e33-container {
+.hero-canvas-container {
   position: absolute;
   top: 0;
   left: 0;
@@ -818,14 +818,14 @@ textarea {
   pointer-events: auto;
 }
 
-.framer-10zmgmm {
+.hero-slide-stage {
   position: relative;
   width: 100%;
   height: 100%;
   overflow: hidden;
 }
 
-.framer-1c8frid-container {
+.hero-canvas-layer {
   position: absolute;
   top: 0;
   left: 0;
@@ -854,8 +854,8 @@ canvas.hero-canvas-el {
   cursor: default;
 }
 
-/* Foreground Content (.framer-cd1pby) */
-.framer-cd1pby {
+/* Foreground Content */
+.hero-foreground {
   position: relative;
   z-index: 3;
   width: 100%;
@@ -866,14 +866,14 @@ canvas.hero-canvas-el {
   pointer-events: none;
 }
 
-.framer-wvensi {
+.hero-content {
   width: 100%;
   display: flex;
   flex-direction: column;
   gap: 40px;
 }
 
-.framer-lp16b8 {
+.hero-text-row {
   display: flex;
   flex-direction: row;
   align-items: flex-end;
@@ -883,12 +883,12 @@ canvas.hero-canvas-el {
 }
 
 /* Huge Headline: AUTO WASH */
-.framer-pqk0od {
+.hero-headline-col {
   flex: 1 0 0;
   max-width: 560px;
 }
 
-.framer-text.hero-title {
+.hero-title {
   font-family: var(--font-display);
   font-size: 100px;
   font-weight: 700;
@@ -924,7 +924,7 @@ canvas.hero-canvas-el {
 }
 
 /* Right Column: Subtitle + Button Wrapper */
-.framer-8nea3v {
+.hero-actions-col {
   flex: 1 0 0;
   max-width: 388px;
   display: flex;
@@ -934,7 +934,7 @@ canvas.hero-canvas-el {
   pointer-events: auto;
 }
 
-.framer-xf2fq6 p.hero-subtitle {
+.hero-subtitle-wrap p.hero-subtitle {
   font-family: var(--font-body);
   font-size: 20px;
   font-weight: 400;
@@ -949,19 +949,19 @@ canvas.hero-canvas-el {
   transition: opacity 0.8s ease 0.4s, transform 0.8s ease 0.4s;
 }
 
-.framer-xf2fq6 p.hero-subtitle.visible {
+.hero-subtitle-wrap p.hero-subtitle.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
 /* CTA Pill Button: Book Your Car Wash */
-.framer-1nkgio4-container {
+.hero-cta-wrap {
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
 }
 
-.framer-1nkgio4-container.visible {
+.hero-cta-wrap.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -991,7 +991,7 @@ canvas.hero-canvas-el {
   font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
   color: var(--white);
   white-space: nowrap;
-  transition: color 0.55s var(--ease-framer);
+  transition: color 0.55s var(--ease-smooth);
 }
 
 .hero-cta-bg {
@@ -1004,8 +1004,8 @@ canvas.hero-canvas-el {
   background-color: var(--white);
   border-radius: 100px;
   z-index: 1;
-  transition: width 0.65s var(--ease-framer),
-    right 0.65s var(--ease-framer);
+  transition: width 0.65s var(--ease-smooth),
+    right 0.65s var(--ease-smooth);
 }
 
 .hero-cta-btn:hover .hero-cta-bg {
@@ -1034,7 +1034,7 @@ canvas.hero-canvas-el {
   stroke: var(--red);
   stroke-width: 2.3;
   fill: none;
-  transition: transform 0.55s var(--ease-framer);
+  transition: transform 0.55s var(--ease-smooth);
 }
 
 .hero-cta-btn:hover .hero-cta-icon-wrap svg {
@@ -1081,7 +1081,7 @@ canvas.hero-canvas-el {
   background-color: var(--red);
   border-radius: 100px;
   transform: scaleX(0);
-  transition: transform 1s var(--ease-framer);
+  transition: transform 1s var(--ease-smooth);
 }
 
 .hero-slide-dot:first-child::after {
@@ -1097,28 +1097,28 @@ canvas.hero-canvas-el {
 }
 
 @media (max-width: 1379.98px) {
-  .framer-um07fi {
+  .hero-section {
     padding: 0 30px 48px;
     height: 100vh;
     min-height: 549px;
   }
 
-  .framer-pqk0od {
+  .hero-headline-col {
     max-width: 360px;
   }
 
-  .framer-text.hero-title {
+  .hero-title {
     font-size: 68px;
   }
 
-  .framer-8nea3v {
+  .hero-actions-col {
     max-width: 360px;
     gap: 20px;
   }
 }
 
 @media (max-width: 767.98px) {
-  .framer-um07fi {
+  .hero-section {
     padding: 115px 20px 64px;
     height: auto;
     min-height: 100vh;
@@ -1128,23 +1128,23 @@ canvas.hero-canvas-el {
     bottom: 18px;
   }
 
-  .framer-lp16b8 {
+  .hero-text-row {
     flex-direction: column;
     align-items: flex-start;
     gap: 20px;
   }
 
-  .framer-pqk0od {
+  .hero-headline-col {
     flex: none;
     width: 100%;
     max-width: 100%;
   }
 
-  .framer-text.hero-title {
+  .hero-title {
     font-size: 54px;
   }
 
-  .framer-8nea3v {
+  .hero-actions-col {
     flex: none;
     max-width: 100%;
     width: 100%;
@@ -1228,7 +1228,7 @@ canvas.hero-canvas-el {
   transform-style: preserve-3d;
   translate: 0 0;
   transform: rotateY(0deg);
-  transition: translate 0.3s var(--ease-framer) 0s, transform 0.55s var(--ease-framer) 0s;
+  transition: translate 0.3s var(--ease-smooth) 0s, transform 0.55s var(--ease-smooth) 0s;
 }
 
 .flip-card:hover .flip-card-inner {
@@ -1481,7 +1481,7 @@ canvas.hero-canvas-el {
   border-top: 1px solid var(--pink-border);
   border-bottom: 1px solid var(--pink-border);
   cursor: pointer;
-  transition: border-color 0.4s var(--ease-framer);
+  transition: border-color 0.4s var(--ease-smooth);
 }
 
 .service-item + .service-item {
@@ -1504,7 +1504,7 @@ canvas.hero-canvas-el {
 
 .service-item-title {
   color: var(--dark);
-  transition: color 0.35s var(--ease-framer);
+  transition: color 0.35s var(--ease-smooth);
 }
 
 .service-item.is-open .service-item-title {
@@ -1545,7 +1545,7 @@ canvas.hero-canvas-el {
 .service-item-body {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.45s var(--ease-framer), margin-top 0.45s var(--ease-framer);
+  transition: grid-template-rows 0.45s var(--ease-smooth), margin-top 0.45s var(--ease-smooth);
   margin-top: 0;
 }
 
@@ -2237,7 +2237,7 @@ canvas.hero-canvas-el {
   border-bottom: 1px solid var(--pink-line);
   padding: 32px 0;
   cursor: pointer;
-  transition: border-color 0.4s var(--ease-framer);
+  transition: border-color 0.4s var(--ease-smooth);
 }
 
 .faq-item + .faq-item {
@@ -2305,7 +2305,7 @@ canvas.hero-canvas-el {
 .faq-answer-wrap {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.4s var(--ease-framer), margin-top 0.4s var(--ease-framer);
+  transition: grid-template-rows 0.4s var(--ease-smooth), margin-top 0.4s var(--ease-smooth);
   margin-top: 0;
 }
 
@@ -2412,7 +2412,7 @@ canvas.hero-canvas-el {
   translate: 0 -1vh;
 }
 
-/* Slide-text CTA Button (framer-agKuX) */
+/* Slide-text CTA Button */
 .cta-pill-btn {
   display: flex;
   align-items: center;
@@ -3004,7 +3004,7 @@ select.form-input:invalid {
 
 .footer-link {
   color: var(--white);
-  transition: color 0.3s var(--ease-framer);
+  transition: color 0.3s var(--ease-smooth);
 }
 
 .footer-link:hover {
@@ -3027,7 +3027,7 @@ select.form-input:invalid {
 
 .footer-copyright a {
   color: var(--white);
-  transition: color 0.4s var(--ease-framer);
+  transition: color 0.4s var(--ease-smooth);
 }
 
 .footer-copyright a:hover {
@@ -3108,7 +3108,7 @@ select.form-input:invalid {
 
 .contact-info-pill a {
   color: var(--charcoal);
-  transition: color 0.4s var(--ease-framer);
+  transition: color 0.4s var(--ease-smooth);
 }
 
 .contact-info-pill a:hover {
@@ -4101,7 +4101,7 @@ select.form-input:invalid {
 
 /* Small & Compact Phones: <= 420px (320px - 420px screens) */
 @media (max-width: 420px) {
-  .framer-text.hero-title {
+  .hero-title {
     font-size: 44px;
   }
 

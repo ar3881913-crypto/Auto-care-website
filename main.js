@@ -143,7 +143,7 @@
       const subtitle = document.querySelector(".hero-subtitle");
       if (subtitle) subtitle.classList.add("visible");
 
-      const cta = document.querySelector(".framer-1nkgio4-container");
+      const cta = document.querySelector(".hero-cta-wrap");
       if (cta) cta.classList.add("visible");
     }
 
@@ -241,7 +241,7 @@
       if (webglDisabled && canvas.style.display === "none") return;
       webglDisabled = true;
       canvas.style.display = "none";
-      slider.style.transition = "background-image 1s var(--ease-framer)";
+      slider.style.transition = "background-image 1s var(--ease-smooth)";
       syncSlideUI(currentSlideIndex);
     }
 
